@@ -1,0 +1,5 @@
+{
+  "name": "AI Content Sanitizer",
+  "description": "A backend service that acts as a proxy between users and web content, using AI to analyze, filter, and sanitize web pages in real-time.",
+  "requestFramePermissions": []
+}
